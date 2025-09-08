@@ -60,4 +60,86 @@
 
 
 
-// Q-6.
+// Q-6.WAP to check whether a number is even or odd?
+// int main(){
+//     int a;
+//     printf("Enter a number you want to check whether it is even or odd :");
+//     scanf("%d",&a);
+//     if (a%2 ==0){
+//         printf(" %d is an Even number.",a);
+//     } else {
+//         printf(" %d is an Odd Number",a);
+//     }
+
+//     return 0;
+// }
+
+
+//Q7. Print 1(true) or 0(false) for following statements:
+//a. if its sunday & it's snowing--> true
+// int main(){
+//     int its_sunday= 1;
+//     int its_snowing_today=0;
+//     printf("%d \n", its_sunday||its_snowing_today);
+//     printf("%d \n", !(its_sunday)||(its_snowing_today));
+//     return 0;
+// }
+
+//b. if it's monday or it's raining -->true
+// int main(){
+//     int its_monday= 1;
+//     int its_raining=0;
+//     printf("%d \n", its_monday ||its_raining);
+//     printf("%d \n",!(its_monday)||(its_raining));
+//     return 0;
+// }
+
+//c. if a number is greater than 9 & less than 100 --> true
+// int main(){
+//     int a;
+//     printf("Write a number :");
+//     scanf("%d",&a);
+//     printf("%d \n", a>9 && a<100);
+//     return 0;
+// }
+
+
+//Q10.WAP To give grades to a student:
+// int main(){
+//     int marks;
+//     printf("Please enter your marks obtained (0-100):");
+//     scanf("%d",&marks);
+
+//     if (marks<30) {
+//         printf("Sorry you are fail ! Your grade is C grade on %d marks. Better luck next time! \n",marks);
+//     } else if ((marks>=30) && (marks<70) ){
+//         printf("Your grade is B grade on %d marks.\n",marks);
+//     }else if ((marks>=70)&& (marks<90)){
+//         printf("Your grade is A grade on %d marks.\n",marks);
+//     } else {
+//         printf("Congratulations! Your grade is A+ grade on %d marks.",marks);
+//     }
+
+//     return 0;
+// }
+
+
+
+//WAP to find if a character entered by a user is upper case or not?
+int main(){
+    char ch;
+    printf("Enter the character you want to check:");
+    scanf("%c",&ch);
+
+    if ((ch>='A') && ch<= 'Z'){
+        printf("The character you entered is in upper case. \n");
+    } else if((ch>='a') && (ch<='z')) {
+        printf("The character you entered is in lower case. \n") ;
+    } else {
+        printf("The character entered by you is not an english alphabet");
+        };
+    
+        return 0;
+    }
+
+   

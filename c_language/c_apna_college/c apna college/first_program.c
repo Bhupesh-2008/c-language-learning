@@ -118,9 +118,73 @@
 // ! ---> NOT OPERATOR :
 // It always gives the opposite answer of the statement which is being input.
 
-int main(){
-    printf("%d \n", (4>=3)&&(5>8));
-    printf("%d", (4>=3)||(5>8));
+// int main(){
+//     printf("%d \n", (4>=3)&&(5>8));
+//     printf("%d", (4>=3)||(5>8));
     
+//     return 0;
+// }
+
+
+
+//                     CONDITIONAL STATEMENTS
+// IF ELSE STATEMENTS:::
+// int main(){
+//     int age;
+//     printf("Input your age:");
+//     scanf("%d",&age);
+
+//     if (age>18){
+//         printf("You can drive.\n");
+//         printf("You can Vote. \n");
+//         printf("You are an adult.");
+//     } else{
+//         printf("You can't vote.\n");
+//         printf("You are not an adult.\n");
+//         printf("You can't drive.");
+//     }
+
+//     return 0;
+
+//}
+
+
+//   TERNARY OPERATOR:::
+// Condition? do Something if TRUE : do Something if FALSE
+// int main(){
+//     int age;
+//     printf("Input your age:");
+//     scanf("%d",&age);
+
+//     age>= 18? printf("adult \n") : printf(" not adult \n");
+
+//     return 0;
+// }
+
+
+//SWITCH :::
+int main(){
+    int day; // 1- monday, 2- tuesday, 3- wednesday, 4-thursday, 5-friday, 6-saturday, 7-sunday
+    printf("Enter a day (1-7):");
+    scanf("%d",&day);
+
+    switch (day){
+        case 1 : printf("Monday \n");
+                 break;
+        case 2 : printf("Tuesday \n");
+                 break;
+        case 3 : printf("Wednesday \n");
+                  break;
+        case 4 : printf("Thursday \n");
+                  break;
+        case 5 : printf("Friday \n");
+                  break;
+        case 6 : printf("Saturday \n");
+                  break;
+        case 7 : printf("Sunday \n");
+                  break;
+        default : printf("Day input is not a valid input\n");
+                  break;
+    }
     return 0;
 }

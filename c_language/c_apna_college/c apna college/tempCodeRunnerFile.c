@@ -1,8 +1,6 @@
 int main(){
-    int a, cube;
-    printf("Input a number whose cube you want to find :");
-    scanf("%d",&a);
-    cube= a*a*a;
-    printf("The cube of %d is = %d",a,cube);
+    printf("%d \n", (4>=3)&&(5>8));
+    printf("%d", (4>=3)||(5>8));
+    
     return 0;
 }
