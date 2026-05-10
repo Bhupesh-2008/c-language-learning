@@ -55,12 +55,12 @@
 
 // Q- 5. Simple Interest– Read Principal (P), Time (T), and Rate (R) from the user and
 //  calculate SI = (P × T × R) / 100
-void main(){
-    int P, T, R;
-    printf("put the values of : P= T= R=");
-    scanf("%d \n %d \n %d \n", &P,&T,&T);
-    int SI= (P*T*R)/100;
-    printf("The value of SI is:%d\n",SI);
+// void main(){
+//     int P, T, R;
+//     printf("put the values of : P= T= R=");
+//     scanf("%d \n %d \n %d \n", &P,&T,&T);
+//     int SI= (P*T*R)/100;
+//     printf("The value of SI is:%d\n",SI);
 
 
-}
+// }

@@ -1,5 +1,6 @@
 {
     "files.associations": {
         "xlocale": "c"
-    }
+    },
+    "code-runner.clearPreviousOutput": false
 }

@@ -1,0 +1,1 @@
+printf("The address of ptr is %d\n",&*ptr);

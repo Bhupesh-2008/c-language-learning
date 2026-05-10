@@ -1,0 +1,7 @@
+#include<stdio.h>
+#include<math.h>
+
+//WAP to search for a given element in an array .Return true if it is presenty else false.
+int main(){
+    
+}

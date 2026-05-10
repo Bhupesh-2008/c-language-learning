@@ -1,0 +1,210 @@
+//Q1.WAP to find the index of first positive number and first negative number in a one dimensional array containing both positive and negative numbers.
+#include<stdio.h>
+int main(){
+    int arr[5]={1,2,5,-4,7};
+    int size = sizeof(arr) / sizeof(arr[0]);
+    int posIndex = -1, negIndex = -1;
+
+    for (int i = 0; i < size; i++) {
+        if (arr[i] > 0 && posIndex == -1) {
+            posIndex = i;
+        }
+        if (arr[i] < 0 && negIndex == -1) {
+            negIndex = i;
+        }
+        if (posIndex != -1 && negIndex != -1) {
+            break;
+        }
+    }
+
+    if (posIndex != -1)
+        printf("First positive number is at index: %d\n", posIndex);
+    else
+        printf("No positive number found.\n");
+
+    if (negIndex != -1)
+        printf("First negative number is at index: %d\n", negIndex);
+    else
+     printf("No negative number found.\n");
+
+    return 0;
+}
+
+
+
+
+
+//Q2. WAP to input a 3*3 matrix, display it in matrix form, and display the product of the matrix with itself
+#include <stdio.h>
+
+int main() {
+    int matrix[3][3], result[3][3] = {0};
+
+    // Input the matrix
+    printf("Enter elements of 3x3 matrix:\n");
+    for (int i = 0; i < 3; i++) {
+        for (int j = 0; j < 3; j++) {
+            printf("Element [%d][%d]: ", i, j);
+            scanf("%d", &matrix[i][j]);
+        }
+    }
+
+    // Display the matrix
+    printf("\nMatrix:\n");
+    for (int i = 0; i < 3; i++) {
+        for (int j = 0; j < 3; j++) {
+            printf("%4d", matrix[i][j]);
+        }
+        printf("\n");
+    }
+
+    // Multiply matrix with itself
+    for (int i = 0; i < 3; i++) {
+        for (int j = 0; j < 3; j++) {
+            for (int k = 0; k < 3; k++) {
+                result[i][j] += matrix[i][k] * matrix[k][j];
+            }
+        }
+    }
+
+    // Display the result
+    printf("\nProduct of matrix with itself:\n");
+    for (int i = 0; i < 3; i++) {
+        for (int j = 0; j < 3; j++) {
+            printf("%4d", result[i][j]);
+        }
+        printf("\n");
+    }
+
+    return 0;
+}
+
+
+
+
+
+//Q-3. WAP to input a 3*3 matrix , display it in matrix form,and display its transpose matrix
+#include <stdio.h>
+
+int main() {
+    int matrix[3][3], transpose[3][3];
+
+    // Input the matrix
+    printf("Enter elements of 3x3 matrix:\n");
+    for (int i = 0; i < 3; i++) {
+        for (int j = 0; j < 3; j++) {
+            printf("Element [%d][%d]: ", i, j);
+            scanf("%d", &matrix[i][j]);
+        }
+    }
+
+    // Display the original matrix
+    printf("\nOriginal Matrix:\n");
+    for (int i = 0; i < 3; i++) {
+        for (int j = 0; j < 3; j++) {
+            printf("%4d", matrix[i][j]);
+        }
+        printf("\n");
+    }
+
+    // Compute transpose
+    for (int i = 0; i < 3; i++) {
+        for (int j = 0; j < 3; j++) {
+            transpose[j][i] = matrix[i][j];
+        }
+    }
+
+    // Display the transpose
+    printf("\nTranspose Matrix:\n");
+    for (int i = 0; i < 3; i++) {
+        for (int j = 0; j < 3; j++) {
+            printf("%4d", transpose[i][j]);
+        }
+        printf("\n");
+    }
+
+    return 0;
+}
+
+
+
+
+
+//Q-3. WAP to input a 3*3 matrix , display it in matrix form,and display its transpose matrix
+#include <stdio.h>
+
+int main() {
+    int matrix[3][3], transpose[3][3];
+
+    // Input the matrix
+    printf("Enter elements of 3x3 matrix:\n");
+    for (int i = 0; i < 3; i++) {
+        for (int j = 0; j < 3; j++) {
+            printf("Element [%d][%d]: ", i, j);
+            scanf("%d", &matrix[i][j]);
+        }
+    }
+
+    // Display the original matrix
+    printf("\nOriginal Matrix:\n");
+    for (int i = 0; i < 3; i++) {
+        for (int j = 0; j < 3; j++) {
+            printf("%4d", matrix[i][j]);
+        }
+        printf("\n");
+    }
+
+    // Compute transpose
+    for (int i = 0; i < 3; i++) {
+        for (int j = 0; j < 3; j++) {
+            transpose[j][i] = matrix[i][j];
+        }
+    }
+
+    // Display the transpose
+    printf("\nTranspose Matrix:\n");
+    for (int i = 0; i < 3; i++) {
+        for (int j = 0; j < 3; j++) {
+            printf("%4d", transpose[i][j]);
+        }
+        printf("\n");
+    }
+
+    return 0;
+}
+
+
+
+
+
+//Q-4. WAP to find the difference between the largest and smallest element in an array.
+#include <stdio.h>
+
+int main() {
+    int arr[100], n;
+    int largest, smallest;
+
+    printf("Enter number of elements: ");
+    scanf("%d", &n);
+
+    printf("Enter %d elements:\n", n);
+    for (int i = 0; i < n; i++) {
+        scanf("%d", &arr[i]);
+    }
+
+    largest = smallest = arr[0];
+
+    for (int i = 1; i < n; i++) {
+        if (arr[i] > largest)
+            largest = arr[i];
+        if (arr[i] < smallest)
+            smallest = arr[i];
+    }
+
+    int diff = largest - smallest;
+    printf("Largest element: %d\n", largest);
+    printf("Smallest element: %d\n", smallest);
+    printf("Difference: %d\n", diff);
+
+    return 0;
+}

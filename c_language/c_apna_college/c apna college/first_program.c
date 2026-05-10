@@ -163,28 +163,143 @@
 
 
 //SWITCH :::
-int main(){
-    int day; // 1- monday, 2- tuesday, 3- wednesday, 4-thursday, 5-friday, 6-saturday, 7-sunday
-    printf("Enter a day (1-7):");
-    scanf("%d",&day);
+// int main(){
+//     int day; // 1- monday, 2- tuesday, 3- wednesday, 4-thursday, 5-friday, 6-saturday, 7-sunday
+//     printf("Enter a day (1-7):");
+//     scanf("%d",&day);
 
-    switch (day){
-        case 1 : printf("Monday \n");
-                 break;
-        case 2 : printf("Tuesday \n");
-                 break;
-        case 3 : printf("Wednesday \n");
-                  break;
-        case 4 : printf("Thursday \n");
-                  break;
-        case 5 : printf("Friday \n");
-                  break;
-        case 6 : printf("Saturday \n");
-                  break;
-        case 7 : printf("Sunday \n");
-                  break;
-        default : printf("Day input is not a valid input\n");
-                  break;
-    }
-    return 0;
-}
+//     switch (day){
+//         case 1 : printf("Monday \n");
+//                  break;
+//         case 2 : printf("Tuesday \n");
+//                  break;
+//         case 3 : printf("Wednesday \n");
+//                   break;
+//         case 4 : printf("Thursday \n");
+//                   break;
+//         case 5 : printf("Friday \n");
+//                   break;
+//         case 6 : printf("Saturday \n");
+//                   break;
+//         case 7 : printf("Sunday \n");
+//                   break;
+//         default : printf("Day input is not a valid input\n");
+//                   break;
+//     }
+//     return 0;
+// }
+
+
+
+//                     LOOPS
+// FOR LOOP:::  
+// int main(){
+//     for(int i=1; i<=5; i++){
+//         printf(" %d Hello world. \n",i);
+//     }
+//     return 0;
+// }
+
+
+
+// int main(){
+//     for (float i=1.0; i<=5.0; i++){
+//         printf("%f \n", i);
+//     }
+
+//     for (char ch='a';ch<='z'; ch++){
+//         printf("%c \n",ch);
+//     }
+//     return 0;
+// }
+
+
+//    INFINITE LOOP
+// int main(){
+//     for(int i=1; ;i++){
+//         printf("Hello World.\n");
+//     }
+//         return 0;
+// }
+
+
+//WHILE LOOP:::
+// int main(){
+//     int i=1;
+//     while(i<=5){
+//         printf("Hello World \n");
+//         i++;
+//     }
+//     return 0;
+// }
+
+
+//DO WHILE LOOP:::
+// int main(){
+//     int i=1;
+//     do{
+//         printf("%d \n",i);
+//         i++;
+//     } while(i<=5);
+//     return 0;
+// }
+
+
+
+// BREAK STATEMENT:::
+// int main(){
+//     for (int i=1; i<=5; i++){
+//         if (i==3){
+//             break;
+//         }
+//         printf("%d \n",i);
+
+//     }
+//     printf("end");
+//     return 0;
+// }
+
+//CONTINUE STATEMENT::: Yeh jo value hmne condition mein di h usko chhod kr baaki sb print krwa deta h
+// int main(){
+//     for (int i=1;i<=5; i++) {
+//         if (i==3){
+//             continue;
+//         }
+//          printf("%d \n",i);
+//     }
+//     return 0;
+// }
+
+
+//                FUNCTIONS
+// yeh stepwise kaam krega jaise niche likha h
+//declaration/prototype
+// void printHello();
+// int main(){
+//     printHello(); // function call
+//     return 0;
+// }
+
+// //function definition
+// void printHello(){
+//     printf("Hello!");
+// }
+
+
+
+//               RECURSION
+// void printHW(int count);
+
+// int main(){
+//     printHW(5);
+//     return 0;
+// }
+
+// void printHW(int count){
+//     if (count==0){
+//         return;
+//     }
+
+//     printf("Hello World !\n");
+//     printHW(count-1);
+// }
